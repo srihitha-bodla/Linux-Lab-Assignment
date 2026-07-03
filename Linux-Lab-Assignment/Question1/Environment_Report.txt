@@ -1,0 +1,78 @@
+Linux Environment Verification Report
+
+1. Username
+Command:
+whoami
+
+Output:
+srihitha
+
+Explanation:
+This command displays the username of the currently logged-in Linux user. It confirms that the current user is srihitha.
+
+--------------------------------------------------
+
+2. User Groups
+Command:
+groups
+
+Output:
+srihitha adm cdrom sudo dip plugdev users
+
+Explanation:
+This command displays all the groups associated with the current user account. It helps identify the user's permissions and privileges.
+
+--------------------------------------------------
+
+3. Current Shell
+Command:
+echo $SHELL
+
+Output:
+/bin/bash
+
+Explanation:
+This command displays the default shell being used. The output indicates that Bash is the active shell.
+
+--------------------------------------------------
+
+4. Current Working Directory
+Command:
+pwd
+
+Output:
+/mnt/c/Users/Srihitha
+
+Explanation:
+This command displays the current working directory. It shows where the user is currently working in the file system.
+
+--------------------------------------------------
+
+5. List of Files and Directories
+Command:
+ls -la
+
+Output:
+(Refer to the terminal screenshot)
+
+Explanation:
+This command lists all files and directories, including hidden files, along with detailed information such as permissions, owner, size, and modification date.
+
+--------------------------------------------------
+
+6. Network Connectivity
+Command:
+ping -c 4 google.com
+
+Output:
+4 packets transmitted, 4 received, 0% packet loss
+
+Explanation:
+This command verifies network connectivity by sending four packets to Google. The successful replies confirm that the internet connection is working.
+
+--------------------------------------------------
+
+Observation
+
+The Linux environment was successfully verified. The user account, shell, working directory, files, and network connectivity are functioning correctly.
+

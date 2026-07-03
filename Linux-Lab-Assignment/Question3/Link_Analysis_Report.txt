@@ -1,0 +1,88 @@
+Question 3 – File System and Link Analysis
+
+Command:
+touch original.txt
+
+Output:
+Created the original file.
+
+Explanation:
+This command creates an empty file named original.txt.
+
+--------------------------------------------------
+
+Command:
+ln original.txt hardlink.txt
+
+Output:
+Hard link created.
+
+Explanation:
+The hard link shares the same inode as the original file.
+
+--------------------------------------------------
+
+Command:
+ln -s original.txt softlink.txt
+
+Output:
+Symbolic link created.
+
+Explanation:
+The symbolic link stores the pathname of the original file.
+
+--------------------------------------------------
+
+Command:
+ls -li
+
+Output:
+Displayed inode numbers.
+
+Explanation:
+The original file and hard link have the same inode number, while the symbolic link has a different inode number.
+
+--------------------------------------------------
+
+Command:
+stat original.txt
+stat hardlink.txt
+stat softlink.txt
+
+Output:
+Displayed metadata.
+
+Explanation:
+The stat command displays inode number, permissions, owner, timestamps and file size.
+
+--------------------------------------------------
+
+Command:
+echo "Linux Link Analysis" > original.txt
+
+Output:
+Content successfully written.
+
+Explanation:
+The text is stored in the original file and is accessible through both links.
+
+--------------------------------------------------
+
+Command:
+rm original.txt
+
+Output:
+Original file deleted.
+
+Explanation:
+The hard link still contains the file data because it shares the same inode. The symbolic link becomes broken because its target file no longer exists.
+
+--------------------------------------------------
+
+Summary of Findings
+
+• Original file and hard link have the same inode number.
+• Symbolic link has a different inode number.
+• Hard links continue to work after deleting the original file.
+• Symbolic links become broken after deleting the original file.
+• Linux uses inode structures to manage files efficiently.

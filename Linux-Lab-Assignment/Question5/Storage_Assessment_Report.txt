@@ -1,0 +1,59 @@
+Storage Assessment Report
+
+1. Available Storage Devices
+- Primary device: /dev/sdd
+
+2. Mounted File Systems
+- /
+- /mnt/c
+- /tmp
+
+3. Disk Usage Statistics
+- Root filesystem usage: 1%
+- C: drive usage: 73%
+
+4. Inode Utilization
+- Approximately 1% inode usage.
+
+5. Storage Health Observations
+- Storage is healthy.
+- Sufficient free space is available.
+- No inode issues detected.
+
+6. Recommendations
+- Monitor disk usage regularly.
+- Remove unnecessary files.
+- Maintain sufficient free space.
+- Monitor inode usage periodically.
+
+Conclusion
+The storage system is healthy and suitable for deploying an application server.Storage Assessment Report
+
+1. Available Storage Devices
+- Primary device: /dev/sdd
+
+2. Mounted File Systems
+- /
+- /mnt/c
+- /tmp
+
+3. Disk Usage Statistics
+- Root filesystem usage: 1%
+- C: drive usage: 73%
+
+4. Inode Utilization
+- Approximately 1% inode usage.
+
+5. Storage Health Observations
+- Storage is healthy.
+- Sufficient free space is available.
+- No inode issues detected.
+
+6. Recommendations
+- Monitor disk usage regularly.
+- Remove unnecessary files.
+- Maintain sufficient free space.
+- Monitor inode usage periodically.
+
+Conclusion
+The storage system is healthy and suitable for deploying an application server.

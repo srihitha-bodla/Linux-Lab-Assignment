@@ -1,0 +1,35 @@
+Question 4 – Linux File Access Investigation
+
+Command 1:
+ls -l sample.txt
+
+Purpose:
+Displays the file permissions, owner, group, size and modification time.
+
+------------------------------------------------
+
+Command 2:
+stat sample.txt
+
+Purpose:
+Displays detailed metadata such as inode number, permissions, timestamps, owner and block information.
+
+------------------------------------------------
+
+Command 3:
+file sample.txt
+
+Purpose:
+Identifies the file type.
+
+------------------------------------------------
+
+Command 4:
+lsof sample.txt
+
+Output:
+No output was displayed because no process was currently using the file.
+
+Conclusion:
+The file exists correctly and Linux utilities successfully displayed its metadata. The lsof command returned no output because the file was not opened by any running process.
+
